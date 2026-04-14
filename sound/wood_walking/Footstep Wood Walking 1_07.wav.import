@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://ddcmux4vofayp"
+path="res://.godot/imported/Footstep Wood Walking 1_07.wav-447d5d7cae967b3c4359287c3c9826c5.sample"
+
+[deps]
+
+source_file="res://sound/wood_walking/Footstep Wood Walking 1_07.wav"
+dest_files=["res://.godot/imported/Footstep Wood Walking 1_07.wav-447d5d7cae967b3c4359287c3c9826c5.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

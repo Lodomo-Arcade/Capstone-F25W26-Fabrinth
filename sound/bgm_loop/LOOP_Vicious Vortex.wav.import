@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://by0288p5anwpt"
+path="res://.godot/imported/LOOP_Vicious Vortex.wav-beed0965598a9271adefbacc1fdc279a.sample"
+
+[deps]
+
+source_file="res://sound/bgm_loop/LOOP_Vicious Vortex.wav"
+dest_files=["res://.godot/imported/LOOP_Vicious Vortex.wav-beed0965598a9271adefbacc1fdc279a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

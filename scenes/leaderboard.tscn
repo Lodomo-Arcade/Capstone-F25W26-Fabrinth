@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://c736ei2ggacgy"]
+
+[ext_resource type="Script" uid="uid://bv0ir4f40608g" path="res://gdscripts/leaderboard.gd" id="1_mrg81"]
+[ext_resource type="Texture2D" uid="uid://ccj3hf03rv44f" path="res://assets/interface/leaderboard.png" id="2_wgq7h"]
+
+[node name="Leaderboard" type="Control" unique_id=770363702]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_mrg81")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1289989239]
+texture_filter = 1
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("2_wgq7h")
+
+[node name="LeaderboardVBox" type="VBoxContainer" parent="." unique_id=1021627523]
+layout_mode = 0
+offset_left = 284.0
+offset_top = 243.0
+offset_right = 797.0
+offset_bottom = 613.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="LeaderboardVBox" unique_id=822796243]
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="LeaderboardVBox" unique_id=991388855]
+layout_mode = 2
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="LeaderboardVBox" unique_id=794556126]
+layout_mode = 2
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="LeaderboardVBox" unique_id=609276756]
+layout_mode = 2
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="LeaderboardVBox" unique_id=2113218686]
+layout_mode = 2
+
+[node name="HBoxContainer6" type="HBoxContainer" parent="LeaderboardVBox" unique_id=642254602]
+layout_mode = 2
+
+[node name="HBoxContainer7" type="HBoxContainer" parent="LeaderboardVBox" unique_id=1634347698]
+layout_mode = 2
+
+[node name="HBoxContainer8" type="HBoxContainer" parent="LeaderboardVBox" unique_id=1144106850]
+layout_mode = 2
+
+[node name="HBoxContainer9" type="HBoxContainer" parent="LeaderboardVBox" unique_id=2021514595]
+layout_mode = 2
+
+[node name="HBoxContainer10" type="HBoxContainer" parent="LeaderboardVBox" unique_id=1164911174]
+layout_mode = 2

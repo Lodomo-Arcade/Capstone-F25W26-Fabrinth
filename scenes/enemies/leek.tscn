@@ -1,0 +1,205 @@
+[gd_scene format=3 uid="uid://i2kcu8iw31uq"]
+
+[ext_resource type="Script" uid="uid://cbo4c5t7ewhtn" path="res://gdscripts/enemies/leek.gd" id="1_1pfa6"]
+[ext_resource type="Texture2D" uid="uid://kpck2syc3r8v" path="res://assets/enemies/leek.png" id="1_klxc1"]
+[ext_resource type="Texture2D" uid="uid://dx1xm1nhq6bb4" path="res://assets/enemies/squishedWithPoints/leek/leekSquashedFIVEPOINTS.png" id="2_4iqu7"]
+[ext_resource type="Texture2D" uid="uid://fmvypuooe0ya" path="res://assets/enemies/leekSquashed.png" id="3_hst5h"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1pfa6"]
+atlas = ExtResource("1_klxc1")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4iqu7"]
+atlas = ExtResource("1_klxc1")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hst5h"]
+atlas = ExtResource("1_klxc1")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ougov"]
+atlas = ExtResource("1_klxc1")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tcrsv"]
+atlas = ExtResource("1_klxc1")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7n30s"]
+atlas = ExtResource("3_hst5h")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e7agp"]
+atlas = ExtResource("3_hst5h")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m60d5"]
+atlas = ExtResource("3_hst5h")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_42jnj"]
+atlas = ExtResource("3_hst5h")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ime0a"]
+atlas = ExtResource("3_hst5h")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ft0t3"]
+atlas = ExtResource("3_hst5h")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_arnap"]
+atlas = ExtResource("3_hst5h")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4lwa7"]
+atlas = ExtResource("2_4iqu7")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wbix4"]
+atlas = ExtResource("2_4iqu7")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ltw4f"]
+atlas = ExtResource("2_4iqu7")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j1j6f"]
+atlas = ExtResource("2_4iqu7")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_clcll"]
+atlas = ExtResource("2_4iqu7")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1tiev"]
+atlas = ExtResource("2_4iqu7")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5r5yf"]
+atlas = ExtResource("2_4iqu7")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ej0lc"]
+atlas = ExtResource("2_4iqu7")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4lwa7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1pfa6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4iqu7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hst5h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ougov")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tcrsv")
+}],
+"loop": true,
+"name": &"default",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7n30s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e7agp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m60d5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_42jnj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ime0a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ft0t3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_arnap")
+}],
+"loop": false,
+"name": &"no_points_death",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4lwa7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wbix4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ltw4f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j1j6f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_clcll")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1tiev")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5r5yf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ej0lc")
+}],
+"loop": false,
+"name": &"points_death",
+"speed": 9.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1pfa6"]
+size = Vector2(22, 37.5)
+
+[node name="Leek" type="Node2D" unique_id=1557273616]
+script = ExtResource("1_1pfa6")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1586853730]
+texture_filter = 1
+position = Vector2(0, -3)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_4lwa7")
+animation = &"no_points_death"
+frame = 6
+frame_progress = 1.0
+
+[node name="DownLeft" type="RayCast2D" parent="." unique_id=1253209160]
+target_position = Vector2(-14, 25)
+
+[node name="DownRight" type="RayCast2D" parent="." unique_id=1200030751]
+target_position = Vector2(12, 25)
+
+[node name="Left" type="RayCast2D" parent="." unique_id=307851751]
+target_position = Vector2(-14, 0)
+
+[node name="Right" type="RayCast2D" parent="." unique_id=1314258329]
+target_position = Vector2(13, 0)
+
+[node name="Hit" type="Area2D" parent="." unique_id=2988545]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hit" unique_id=1413258082]
+position = Vector2(-4, 11)
+shape = SubResource("RectangleShape2D_1pfa6")
+
+[node name="Stomp" type="Area2D" parent="." unique_id=1590397250]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Stomp" unique_id=1525432368]
+polygon = PackedVector2Array(-10, -16, -10, -12, -8, -12, 10, -12, 12, -12, 12, -18, 14, -18, 14, -22, 16, -22, 16, -28, 10, -28, 10, -30, 6, -30, 6, -32, 0, -32, 0, -30, -2, -30, -2, -32, -8, -32, -8, -28, -10, -28)
+
+[connection signal="body_entered" from="Hit" to="." method="_on_hit_body_entered"]
+[connection signal="body_entered" from="Stomp" to="." method="_on_stomp_body_entered"]

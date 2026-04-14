@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://bdsvxady0jyx8"]
+
+[ext_resource type="Texture2D" uid="uid://cmiussgp8eq65" path="res://scenes/End (Idle).png" id="1_5nbog"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_07gpw"]
+radius = 16.0
+height = 46.0
+
+[node name="Finish" type="Area2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+texture = ExtResource("1_5nbog")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 9)
+shape = SubResource("CapsuleShape2D_07gpw")

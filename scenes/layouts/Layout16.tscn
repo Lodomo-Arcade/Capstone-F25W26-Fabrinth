@@ -1,0 +1,52 @@
+[gd_scene format=4 uid="uid://cbgk8ewwrf1e3"]
+
+[ext_resource type="TileSet" uid="uid://dutuxk1ev1e1m" path="res://assets/tilemaps/obsticles.tres" id="2_mwt70"]
+[ext_resource type="PackedScene" uid="uid://ctnyrlo36iyqk" path="res://scenes/collectible.tscn" id="3_dcywu"]
+[ext_resource type="PackedScene" uid="uid://cuna3e666gutk" path="res://scenes/enemies/segfault.tscn" id="4_c3pxm"]
+
+[node name="Layout16" type="Node2D" unique_id=996621119]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=825941192]
+texture_filter = 1
+scale = Vector2(3.25, 3.25)
+tile_map_data = PackedByteArray("AAD7/wEAAAABAAUAAAD8/wEAAAACAAUAAAD9/wEAAAACAAUAAAD+/wEAAAABAAMAAAD//wEAAAAEAAUAAAD+////AAABAAUAAAD/////AAACAAUAAAAAAP//AAACAAUAAAABAP//AAAEAAUAAAADAAEAAQANAAsAAAD7/wMAAAABAAcAAAD//wMAAAAEAAcAAAABAAMAAAAEAAcAAAD+/wMAAAABAAcAAAD7/wIAAAABAAYAAAD+/wIAAAABAAYAAAD+/wAAAAABAAYAAAD//wIAAAAEAAYAAAABAAIAAAAEAAYAAAABAAEAAAAEAAYAAAABAAAAAAAEAAYAAAA=")
+tile_set = ExtResource("2_mwt70")
+
+[node name="Collectible" parent="." unique_id=1468328633 instance=ExtResource("3_dcywu")]
+position = Vector2(-189, 168)
+
+[node name="Collectible2" parent="." unique_id=1542045398 instance=ExtResource("3_dcywu")]
+position = Vector2(-186, 115)
+
+[node name="Collectible3" parent="." unique_id=1577211153 instance=ExtResource("3_dcywu")]
+position = Vector2(-79, 166)
+
+[node name="Collectible4" parent="." unique_id=1309680386 instance=ExtResource("3_dcywu")]
+position = Vector2(-77, 116)
+
+[node name="Collectible5" parent="." unique_id=1925489505 instance=ExtResource("3_dcywu")]
+position = Vector2(48, 130)
+
+[node name="Collectible6" parent="." unique_id=1937080905 instance=ExtResource("3_dcywu")]
+position = Vector2(-50, 30)
+
+[node name="Collectible7" parent="." unique_id=34123351 instance=ExtResource("3_dcywu")]
+position = Vector2(-171, 19)
+
+[node name="Collectible8" parent="." unique_id=738746283 instance=ExtResource("3_dcywu")]
+position = Vector2(-55, -90)
+
+[node name="Collectible9" parent="." unique_id=784369355 instance=ExtResource("3_dcywu")]
+position = Vector2(42, -88)
+
+[node name="Segfault" parent="." unique_id=35049739 instance=ExtResource("4_c3pxm")]
+position = Vector2(-7, -46)
+
+[node name="Segfault2" parent="." unique_id=1267439952 instance=ExtResource("4_c3pxm")]
+position = Vector2(177, -62)
+
+[node name="Collectible10" parent="." unique_id=1243070209 instance=ExtResource("3_dcywu")]
+position = Vector2(124, -115)
+
+[node name="Collectible11" parent="." unique_id=847846236 instance=ExtResource("3_dcywu")]
+position = Vector2(228, -117)

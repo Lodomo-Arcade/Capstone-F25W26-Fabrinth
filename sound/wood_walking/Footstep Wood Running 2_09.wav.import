@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bp27vvgo5o08g"
+path="res://.godot/imported/Footstep Wood Running 2_09.wav-be4e31f04f12b3f4b7d72e08231c795a.sample"
+
+[deps]
+
+source_file="res://sound/wood_walking/Footstep Wood Running 2_09.wav"
+dest_files=["res://.godot/imported/Footstep Wood Running 2_09.wav-be4e31f04f12b3f4b7d72e08231c795a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

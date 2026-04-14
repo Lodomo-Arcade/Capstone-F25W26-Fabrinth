@@ -1,0 +1,355 @@
+[gd_scene load_steps=24 format=3 uid="uid://b3bw8bae8u70r"]
+
+[ext_resource type="PackedScene" uid="uid://cfs00401ci4r3" path="res://scenes/level_tile.tscn" id="1_07qnl"]
+[ext_resource type="PackedScene" uid="uid://blnepmimr1qq8" path="res://scenes/tile_background.tscn" id="2_vs5sm"]
+[ext_resource type="PackedScene" uid="uid://dn8pikw0s5gp7" path="res://scenes/demobot.tscn" id="3_bm101"]
+[ext_resource type="Script" uid="uid://bukxfspaugmn1" path="res://gdscripts/camera_behavior.gd" id="4_4vr0y"]
+[ext_resource type="PackedScene" uid="uid://bebukkhssyvc" path="res://scenes/main_character.tscn" id="5_400wk"]
+[ext_resource type="Texture2D" uid="uid://dngnjyyle0ajd" path="res://assets/pngs/interface/score_Blue_OneItem.png" id="6_jyuh4"]
+[ext_resource type="Script" uid="uid://71t50umpiqc3" path="res://gdscripts/hearts.gd" id="7_jyuh4"]
+[ext_resource type="Texture2D" uid="uid://dv54ot5fnauri" path="res://assets/pngs/powerUps/freezeRay/iceBall_ui.png" id="7_mrhko"]
+[ext_resource type="Texture2D" uid="uid://bvuxugp7rwl0l" path="res://assets/pngs/interface/score_Red_OneItem.png" id="8_d233t"]
+[ext_resource type="Texture2D" uid="uid://ccuox43c1vpj1" path="res://assets/interface/heart pixel art 254x254.png" id="8_ncc3k"]
+[ext_resource type="PackedScene" uid="uid://dph64al4kodq2" path="res://scenes/pause_menu.tscn" id="9_mrhko"]
+[ext_resource type="PackedScene" uid="uid://cqfexy3yy3tbr" path="res://scenes/game_over.tscn" id="10_d233t"]
+[ext_resource type="PackedScene" uid="uid://dh4mnjgow5c1g" path="res://scenes/character_select.tscn" id="10_s3ac5"]
+[ext_resource type="PackedScene" uid="uid://dmllu1jtx2wfy" path="res://scenes/start_game.tscn" id="11_8lvr7"]
+[ext_resource type="Script" uid="uid://15gadsesvr12" path="res://gdscripts/character_select.gd" id="11_bm101"]
+[ext_resource type="PackedScene" uid="uid://c736ei2ggacgy" path="res://scenes/leaderboard.tscn" id="12_400wk"]
+[ext_resource type="PackedScene" uid="uid://dle0rtneewy4u" path="res://scenes/music_manager.tscn" id="13_400wk"]
+[ext_resource type="Script" uid="uid://cdrsi5vxhsbe7" path="res://gdscripts/game_manager.gd" id="13_e0gf3"]
+[ext_resource type="PackedScene" uid="uid://uo4evnt547c4" path="res://scenes/character_select2.tscn" id="14_7dv8h"]
+[ext_resource type="AudioStream" uid="uid://cltw8jebomhgn" path="res://sound/bgm_loop/LOOP_UpfortheChallenge.wav" id="14_724tk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_400wk"]
+size = Vector2(50.291653, 53.41667)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4vr0y"]
+size = Vector2(20, 532)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bm101"]
+size = Vector2(20, 532)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mrhko"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_d233t"]
+
+[sub_resource type="AudioStreamWAV" id="AudioStreamWAV_724tk"]
+
+[sub_resource type="AudioStreamWAV" id="AudioStreamWAV_bm101"]
+
+[sub_resource type="AudioStreamWAV" id="AudioStreamWAV_400wk"]
+
+[node name="main" type="Node"]
+
+[node name="SceneObjects" type="Node" parent="."]
+
+[node name="LevelTile" parent="SceneObjects" instance=ExtResource("1_07qnl")]
+position = Vector2(980, 0)
+width = 1040
+
+[node name="TileBackground2" parent="SceneObjects/LevelTile" instance=ExtResource("2_vs5sm")]
+position = Vector2(-1040.0001, 0)
+
+[node name="demobot" parent="SceneObjects" instance=ExtResource("3_bm101")]
+position = Vector2(-136, 131)
+
+[node name="botCamera" type="Camera2D" parent="SceneObjects/demobot" node_paths=PackedStringArray("left_wall")]
+position = Vector2(-2.333332, 0.33332825)
+scale = Vector2(0.33333334, 0.33333334)
+script = ExtResource("4_4vr0y")
+left_wall = NodePath("../../LeftWall")
+
+[node name="SensorArea" type="Area2D" parent="SceneObjects/demobot"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SceneObjects/demobot/SensorArea"]
+position = Vector2(87, -27.333332)
+shape = SubResource("RectangleShape2D_400wk")
+
+<<<<<<< Updated upstream
+[node name="LeftWall" type="AnimatableBody2D" parent="SceneObjects"]
+collision_layer = 2
+collision_mask = 2
+=======
+[node name="LeftWall" type="AnimatableBody2D" parent="SceneObjects" unique_id=1519209174]
+collision_layer = 0
+collision_mask = 0
+>>>>>>> Stashed changes
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SceneObjects/LeftWall"]
+position = Vector2(0, -58)
+shape = SubResource("RectangleShape2D_4vr0y")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="SceneObjects/LeftWall"]
+position = Vector2(1152, -58)
+shape = SubResource("RectangleShape2D_4vr0y")
+
+[node name="KillArea" type="Area2D" parent="SceneObjects/LeftWall"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SceneObjects/LeftWall/KillArea"]
+position = Vector2(-20, -58)
+shape = SubResource("RectangleShape2D_bm101")
+
+<<<<<<< Updated upstream
+[node name="Camera2D" type="Camera2D" parent="SceneObjects" node_paths=PackedStringArray("left_wall")]
+position = Vector2(-143, 132)
+=======
+[node name="CharacterBody2D" parent="SceneObjects" unique_id=1421311931 instance=ExtResource("5_400wk")]
+position = Vector2(5, -29)
+
+[node name="Camera2D" type="Camera2D" parent="SceneObjects/CharacterBody2D" unique_id=531512905 node_paths=PackedStringArray("left_wall")]
+position = Vector2(-49.333336, 53.666668)
+scale = Vector2(0.33333334, 0.33333334)
+>>>>>>> Stashed changes
+limit_left = -582
+limit_top = 0
+limit_bottom = 0
+position_smoothing_enabled = true
+position_smoothing_speed = 7.0
+script = ExtResource("4_4vr0y")
+left_wall = NodePath("../../LeftWall")
+starting_speed = 200.0
+
+<<<<<<< Updated upstream
+[node name="CharacterBody2D" parent="SceneObjects" instance=ExtResource("5_400wk")]
+position = Vector2(5, -29)
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="Panel" type="Panel" parent="UI"]
+offset_right = 204.0
+offset_bottom = 59.0
+=======
+[node name="UI" type="CanvasLayer" parent="." unique_id=790480279]
+
+[node name="Panel" type="Panel" parent="UI" unique_id=1948269681]
+offset_right = 256.0
+offset_bottom = 87.0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_mrhko")
+
+[node name="Score_UI" type="TextureRect" parent="UI/Panel" unique_id=1558205672]
+layout_mode = 0
+offset_left = -14.0
+offset_top = -7.0
+offset_right = 755.0
+offset_bottom = 432.0
+texture = ExtResource("6_jyuh4")
+>>>>>>> Stashed changes
+
+[node name="PointsLabel" type="Label" parent="UI/Panel"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 47.0
+offset_top = -32.0
+offset_right = 107.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 24
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+<<<<<<< Updated upstream
+[node name="Panel2" type="Panel" parent="UI"]
+=======
+[node name="powerup_ui" type="TextureRect" parent="UI/Panel" unique_id=1061761824]
+layout_mode = 0
+offset_left = 209.0
+offset_top = 37.0
+offset_right = 254.0
+offset_bottom = 86.0
+texture = ExtResource("7_mrhko")
+
+[node name="Panel2" type="Panel" parent="UI" unique_id=1841224300]
+>>>>>>> Stashed changes
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -251.0
+offset_right = 5.0
+offset_bottom = 87.0
+grow_horizontal = 0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_d233t")
+
+[node name="Score2_UI" type="TextureRect" parent="UI/Panel2" unique_id=1685368856]
+layout_mode = 0
+offset_left = -495.0
+offset_top = -8.0
+offset_right = 274.0
+offset_bottom = 431.0
+texture = ExtResource("8_d233t")
+
+[node name="PointsLabelP2" type="Label" parent="UI/Panel2"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = -33.0
+offset_right = 131.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 24
+text = " 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+<<<<<<< Updated upstream
+[node name="Hearts" type="HBoxContainer" parent="UI"]
+offset_left = 1.0
+offset_top = 61.0
+offset_right = 117.0
+offset_bottom = 111.0
+script = ExtResource("7_jyuh4")
+
+[node name="Heart1" type="TextureRect" parent="UI/Hearts"]
+custom_minimum_size = Vector2(32, 32)
+=======
+[node name="powerup2_ui" type="TextureRect" parent="UI/Panel2" unique_id=761445815]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 40.0
+offset_right = 48.0
+offset_bottom = 82.0
+texture = ExtResource("7_mrhko")
+
+[node name="Hearts" type="HBoxContainer" parent="UI" unique_id=1178434282]
+offset_left = 14.0
+offset_top = 48.0
+offset_right = 122.0
+offset_bottom = 80.0
+script = ExtResource("7_jyuh4")
+
+[node name="Heart1" type="TextureRect" parent="UI/Hearts" unique_id=1825644181]
+custom_minimum_size = Vector2(32, 30)
+>>>>>>> Stashed changes
+layout_mode = 2
+size_flags_vertical = 0
+texture = ExtResource("8_ncc3k")
+expand_mode = 1
+
+<<<<<<< Updated upstream
+[node name="Heart2" type="TextureRect" parent="UI/Hearts"]
+custom_minimum_size = Vector2(32, 32)
+=======
+[node name="Heart2" type="TextureRect" parent="UI/Hearts" unique_id=1105366018]
+custom_minimum_size = Vector2(32, 30)
+>>>>>>> Stashed changes
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+texture = ExtResource("8_ncc3k")
+expand_mode = 1
+
+<<<<<<< Updated upstream
+[node name="Heart3" type="TextureRect" parent="UI/Hearts"]
+custom_minimum_size = Vector2(32, 32)
+=======
+[node name="Heart3" type="TextureRect" parent="UI/Hearts" unique_id=1817787503]
+custom_minimum_size = Vector2(32, 30)
+>>>>>>> Stashed changes
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+texture = ExtResource("8_ncc3k")
+expand_mode = 1
+
+[node name="HeartsP2" type="HBoxContainer" parent="UI"]
+unique_name_in_owner = true
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -110.0
+offset_top = 47.0
+offset_right = 13.0
+offset_bottom = 250.0
+grow_horizontal = 0
+script = ExtResource("7_jyuh4")
+
+<<<<<<< Updated upstream
+[node name="Heart1" type="TextureRect" parent="UI/HeartsP2"]
+custom_minimum_size = Vector2(32, 32)
+=======
+[node name="Heart1" type="TextureRect" parent="UI/HeartsP2" unique_id=1135099399]
+custom_minimum_size = Vector2(32, 30)
+>>>>>>> Stashed changes
+layout_mode = 2
+size_flags_vertical = 0
+texture = ExtResource("8_ncc3k")
+expand_mode = 1
+
+<<<<<<< Updated upstream
+[node name="Heart2" type="TextureRect" parent="UI/HeartsP2"]
+custom_minimum_size = Vector2(32, 32)
+=======
+[node name="Heart2" type="TextureRect" parent="UI/HeartsP2" unique_id=1393541537]
+custom_minimum_size = Vector2(32, 30)
+>>>>>>> Stashed changes
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+texture = ExtResource("8_ncc3k")
+expand_mode = 1
+
+<<<<<<< Updated upstream
+[node name="Heart3" type="TextureRect" parent="UI/HeartsP2"]
+custom_minimum_size = Vector2(32, 32)
+=======
+[node name="Heart3" type="TextureRect" parent="UI/HeartsP2" unique_id=941443825]
+custom_minimum_size = Vector2(32, 30)
+>>>>>>> Stashed changes
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+texture = ExtResource("8_ncc3k")
+expand_mode = 1
+
+[node name="PauseMenu" parent="UI" instance=ExtResource("9_mrhko")]
+
+[node name="StartGame" parent="UI" node_paths=PackedStringArray("real_player", "demo_bot") instance=ExtResource("11_8lvr7")]
+visible = false
+real_player = NodePath("../../SceneObjects/CharacterBody2D")
+demo_bot = NodePath("../../SceneObjects/demobot")
+
+[node name="PressStartAudio" type="AudioStreamPlayer" parent="UI/StartGame"]
+stream = SubResource("AudioStreamWAV_724tk")
+
+[node name="GameOver" parent="UI" instance=ExtResource("10_d233t")]
+visible = false
+
+[node name="Leaderboard" parent="UI" instance=ExtResource("12_400wk")]
+visible = false
+
+[node name="CharacterSelect" parent="UI" instance=ExtResource("10_s3ac5")]
+script = ExtResource("11_bm101")
+
+[node name="SelectAudio" type="AudioStreamPlayer" parent="UI/CharacterSelect"]
+stream = SubResource("AudioStreamWAV_bm101")
+
+[node name="CharacterSelect2" parent="UI" instance=ExtResource("14_7dv8h")]
+accept_action = &"p2_select"
+
+[node name="SelectAudio" type="AudioStreamPlayer" parent="UI/CharacterSelect2"]
+stream = SubResource("AudioStreamWAV_bm101")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("13_e0gf3")
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+stream = SubResource("AudioStreamWAV_400wk")
+
+[node name="music_manager" parent="." instance=ExtResource("13_400wk")]
+
+[node name="GameplayAudio" type="AudioStreamPlayer" parent="music_manager"]
+stream = ExtResource("14_724tk")
+
+[node name="SelectAudio" type="AudioStreamPlayer" parent="music_manager"]
+
+[node name="LeaderboardAudio" type="AudioStreamPlayer" parent="music_manager"]

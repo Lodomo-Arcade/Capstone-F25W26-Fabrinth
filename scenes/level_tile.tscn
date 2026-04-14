@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cfs00401ci4r3"]
+
+[ext_resource type="Script" uid="uid://bo517s8lqtvb5" path="res://gdscripts/level_tile.gd" id="1_gajmg"]
+[ext_resource type="PackedScene" uid="uid://blnepmimr1qq8" path="res://scenes/tile_background.tscn" id="2_vndgj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6h5l4"]
+size = Vector2(1060, 533)
+
+[node name="LevelTile" type="Node2D" unique_id=245280875]
+script = ExtResource("1_gajmg")
+
+[node name="TileBackground" parent="." unique_id=1268233405 instance=ExtResource("2_vndgj")]
+texture_filter = 1
+
+[node name="Trigger" type="Area2D" parent="." unique_id=1627225096]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Trigger" unique_id=86401140]
+position = Vector2(-10, -58.5)
+shape = SubResource("RectangleShape2D_6h5l4")
+
+[node name="Level area" type="TileMapLayer" parent="." unique_id=2130975909]
+
+[connection signal="body_entered" from="Trigger" to="." method="_on_trigger_body_entered"]

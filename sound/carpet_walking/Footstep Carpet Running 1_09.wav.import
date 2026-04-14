@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bbrejp65fytc4"
+path="res://.godot/imported/Footstep Carpet Running 1_09.wav-73358fbae7a2fce0e1de57b8496f9f18.sample"
+
+[deps]
+
+source_file="res://sound/carpet_walking/Footstep Carpet Running 1_09.wav"
+dest_files=["res://.godot/imported/Footstep Carpet Running 1_09.wav-73358fbae7a2fce0e1de57b8496f9f18.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,42 @@
+[gd_scene load_steps=6 format=4 uid="uid://ddmy6ra3kjagf"]
+
+[ext_resource type="PackedScene" uid="uid://blnepmimr1qq8" path="res://scenes/tile_background.tscn" id="1_tnws0"]
+[ext_resource type="TileSet" uid="uid://dutuxk1ev1e1m" path="res://assets/tilemaps/obsticles.tres" id="2_4cxva"]
+[ext_resource type="PackedScene" uid="uid://ctnyrlo36iyqk" path="res://scenes/collectible.tscn" id="3_sruxc"]
+[ext_resource type="PackedScene" uid="uid://cuna3e666gutk" path="res://scenes/enemies/segfault.tscn" id="4_4cxva"]
+[ext_resource type="PackedScene" uid="uid://dugioi5t1om3w" path="res://scenes/enemies/profDemo.tscn" id="6_vtga1"]
+
+[node name="Layout5" type="Node2D"]
+
+[node name="TileBackground" parent="." instance=ExtResource("1_tnws0")]
+texture_filter = 1
+
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+texture_filter = 1
+scale = Vector2(3.25, 3.25)
+tile_map_data = PackedByteArray("AAD5/wEAAAABAAUAAAD6/wEAAAACAAUAAAD7/wEAAAACAAUAAAD8/wEAAAACAAUAAAD9/wEAAAACAAUAAAD+/wEAAAAEAAUAAAABAAEAAAABAAUAAAACAAEAAAACAAUAAAADAAEAAAACAAUAAAAEAAEAAAACAAUAAAAFAAEAAAACAAUAAAAGAAEAAAAEAAUAAAD5/wIAAAABAAYAAAD5/wMAAAABAAcAAAD+/wIAAAAEAAYAAAD+/wMAAAAEAAcAAAABAAIAAAABAAYAAAAGAAIAAAAEAAYAAAABAAMAAAABAAcAAAAGAAMAAAAEAAcAAAA=")
+tile_set = ExtResource("2_4cxva")
+
+[node name="Collectible" parent="." instance=ExtResource("3_sruxc")]
+position = Vector2(-304, 19)
+
+[node name="Collectible2" parent="." instance=ExtResource("3_sruxc")]
+position = Vector2(-214, -47)
+
+[node name="Collectible3" parent="." instance=ExtResource("3_sruxc")]
+position = Vector2(-123, 20)
+
+[node name="Collectible4" parent="." instance=ExtResource("3_sruxc")]
+position = Vector2(199, 29)
+
+[node name="Collectible5" parent="." instance=ExtResource("3_sruxc")]
+position = Vector2(199, -19)
+
+[node name="Collectible6" parent="." instance=ExtResource("3_sruxc")]
+position = Vector2(197, -61)
+
+[node name="Segfault" parent="." instance=ExtResource("4_4cxva")]
+position = Vector2(99, 61)
+
+[node name="ProfDemo" parent="." instance=ExtResource("6_vtga1")]
+position = Vector2(424, -64)

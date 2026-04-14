@@ -1,0 +1,30 @@
+[gd_scene load_steps=0 format=3 uid="uid://blnepmimr1qq8"]
+
+[ext_resource type="Texture2D" uid="uid://m7j5rolidlev" path="res://assets/gamestage/backdrop/hallwaywithoutFloorBLANK.png" id="1_txl5b"]
+[ext_resource type="Script" uid="uid://xkyu2botx6l1" path="res://gdscripts/tile_background.gd" id="2_t7a06"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ug2nk"]
+size = Vector2(320, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p3tf5"]
+size = Vector2(320, 20)
+
+[node name="TileBackground" type="Sprite2D" unique_id=1212413506]
+z_index = -4096
+scale = Vector2(3.25, 3.25)
+texture = ExtResource("1_txl5b")
+script = ExtResource("2_t7a06")
+
+[node name="DeathBarrier" type="Area2D" parent="." unique_id=296944652]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DeathBarrier" unique_id=1670981153]
+position = Vector2(0, 90)
+shape = SubResource("RectangleShape2D_ug2nk")
+
+[node name="Floor" type="Sprite2D" parent="." unique_id=393584365]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Floor" unique_id=1596167657]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor/StaticBody2D" unique_id=1918910253]
+position = Vector2(0, 74)
+shape = SubResource("RectangleShape2D_p3tf5")

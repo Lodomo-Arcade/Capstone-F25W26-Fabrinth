@@ -1,0 +1,40 @@
+[gd_scene format=4 uid="uid://dcejhqtl1oxbj"]
+
+[ext_resource type="PackedScene" uid="uid://ctnyrlo36iyqk" path="res://scenes/collectible.tscn" id="2_gjauq"]
+[ext_resource type="PackedScene" uid="uid://cuna3e666gutk" path="res://scenes/enemies/segfault.tscn" id="3_54nqf"]
+[ext_resource type="TileSet" uid="uid://dutuxk1ev1e1m" path="res://assets/tilemaps/obsticles.tres" id="3_ng1h7"]
+[ext_resource type="PackedScene" uid="uid://bwi70ik5xcsi3" path="res://scenes/enemies/trashcan.tscn" id="4_ng1h7"]
+
+[node name="Layout1" type="Node2D" unique_id=1938893149]
+texture_filter = 1
+
+[node name="Collectible" parent="." unique_id=261632880 instance=ExtResource("2_gjauq")]
+texture_filter = 1
+position = Vector2(-284, 131)
+
+[node name="Collectible2" parent="." unique_id=571561161 instance=ExtResource("2_gjauq")]
+position = Vector2(-154, 74)
+
+[node name="Collectible3" parent="." unique_id=1618223104 instance=ExtResource("2_gjauq")]
+position = Vector2(-42, 132)
+
+[node name="Collectible4" parent="." unique_id=339732871 instance=ExtResource("2_gjauq")]
+position = Vector2(87, -81)
+
+[node name="Collectible5" parent="." unique_id=1667752798 instance=ExtResource("2_gjauq")]
+position = Vector2(155, -81)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=269624245]
+texture_filter = 1
+scale = Vector2(3.25, 3.25)
+tile_map_data = PackedByteArray("AAD8/wIAAAABAAUAAAD9/wIAAAAEAAUAAAD8/wMAAAABAAcAAAD9/wMAAAAEAAcAAAABAP//AAABAAUAAAACAP//AAACAAUAAAADAP//AAAEAAUAAAABAAAAAAABAAYAAAABAAEAAAABAAYAAAABAAIAAAABAAYAAAADAAAAAAAEAAYAAAADAAEAAAAEAAYAAAADAAIAAAAEAAYAAAABAAMAAAABAAcAAAADAAMAAAAEAAcAAAA=")
+tile_set = ExtResource("3_ng1h7")
+
+[node name="Segfault" parent="." unique_id=2022294466 instance=ExtResource("3_54nqf")]
+position = Vector2(-172, 112)
+
+[node name="Segfault2" parent="." unique_id=35049739 instance=ExtResource("3_54nqf")]
+position = Vector2(88, -40)
+
+[node name="Trashcan" parent="." unique_id=1293789112 instance=ExtResource("4_ng1h7")]
+position = Vector2(208, 112)

@@ -1,0 +1,218 @@
+[gd_scene format=3 uid="uid://cqfexy3yy3tbr"]
+
+[ext_resource type="Script" uid="uid://cpl1081fcg5pr" path="res://gdscripts/game_over.gd" id="1_yxx3c"]
+[ext_resource type="Texture2D" uid="uid://ygqshbx20dtg" path="res://assets/interface/gameOverPNGS/gameOverTITLE.png" id="2_2jtsn"]
+[ext_resource type="Texture2D" uid="uid://bp3t4pnwrrfod" path="res://assets/interface/gameOverPNGS/gameOver_HEART.png" id="3_8bugq"]
+[ext_resource type="Script" uid="uid://5u1f1e4aiu28" path="res://gdscripts/initials_selector.gd" id="3_tbwuq"]
+[ext_resource type="Texture2D" uid="uid://10737kd6u5wb" path="res://assets/interface/gameOverPNGS/gameOver_CONFIRM_UNSELECTED.png" id="5_wawo4"]
+[ext_resource type="Texture2D" uid="uid://4d2atao8q5ex" path="res://assets/interface/gameOverPNGS/gameOver_FIRSTLETTER.png" id="6_56v3a"]
+[ext_resource type="Texture2D" uid="uid://cjlmiyssdj1f2" path="res://assets/interface/gameOverPNGS/gameOver_SECONDLETTER.png" id="7_o57t2"]
+[ext_resource type="Texture2D" uid="uid://bauls2ysufnyt" path="res://assets/interface/gameOverPNGS/gameOver_THIRDLETTER.png" id="8_uq3qu"]
+[ext_resource type="Texture2D" uid="uid://ckm8o7xtlbcq1" path="res://assets/interface/gameOverPNGS/gameOver_CONFIRMSELECTED.png" id="9_8bugq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0p6qk"]
+atlas = ExtResource("2_2jtsn")
+region = Rect2(0, 0, 320, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s4bmq"]
+atlas = ExtResource("2_2jtsn")
+region = Rect2(320, 0, 320, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r8nfu"]
+atlas = ExtResource("2_2jtsn")
+region = Rect2(640, 0, 320, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vumy4"]
+atlas = ExtResource("2_2jtsn")
+region = Rect2(960, 0, 320, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jlwav"]
+atlas = ExtResource("2_2jtsn")
+region = Rect2(1280, 0, 320, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oye1b"]
+atlas = ExtResource("2_2jtsn")
+region = Rect2(1600, 0, 320, 100)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u27yo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0p6qk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s4bmq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r8nfu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vumy4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jlwav")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oye1b")
+}],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qllq4"]
+atlas = ExtResource("3_8bugq")
+region = Rect2(0, 16, 321, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n0gna"]
+atlas = ExtResource("3_8bugq")
+region = Rect2(321, 16, 321, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ly8l7"]
+atlas = ExtResource("3_8bugq")
+region = Rect2(642, 16, 321, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gj05a"]
+atlas = ExtResource("3_8bugq")
+region = Rect2(963, 16, 321, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tdjww"]
+atlas = ExtResource("3_8bugq")
+region = Rect2(1284, 16, 321, 178)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_w8bol"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qllq4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n0gna")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ly8l7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gj05a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tdjww")
+}],
+"loop": true,
+"name": &"default",
+"speed": 3.0
+}]
+
+[node name="game_over" type="Control" unique_id=1531681604]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_yxx3c")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1310314377]
+texture_filter = 1
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0, 0, 0, 1)
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=616184225]
+layout_mode = 0
+offset_left = 399.0
+offset_top = 504.0
+offset_right = 595.0
+offset_bottom = 539.0
+
+[node name="InitialsSelector" type="Control" parent="." unique_id=2025227057]
+texture_filter = 1
+anchors_preset = 0
+offset_top = 2.0
+offset_right = 40.0
+offset_bottom = 42.0
+focus_mode = 2
+script = ExtResource("3_tbwuq")
+
+[node name="GameOverTitle" type="AnimatedSprite2D" parent="InitialsSelector" unique_id=670094493]
+texture_filter = 1
+position = Vector2(589.99994, 164)
+scale = Vector2(2.53125, 2.7999997)
+sprite_frames = SubResource("SpriteFrames_u27yo")
+frame_progress = 0.65074223
+
+[node name="GameOverHeart" type="AnimatedSprite2D" parent="InitialsSelector" unique_id=1153287753]
+texture_filter = 1
+position = Vector2(588.5, 314.49997)
+scale = Vector2(2.1214952, 2.0168536)
+sprite_frames = SubResource("SpriteFrames_w8bol")
+frame_progress = 0.088699184
+
+[node name="Nonselected" type="TextureRect" parent="InitialsSelector" unique_id=768401336]
+layout_mode = 0
+offset_left = 358.0
+offset_top = 165.0
+offset_right = 1118.0
+offset_bottom = 502.0
+texture = ExtResource("5_wawo4")
+
+[node name="Highlight1" type="TextureRect" parent="InitialsSelector" unique_id=229776485]
+layout_mode = 0
+offset_left = 413.0
+offset_top = 370.0
+offset_right = 810.0
+offset_bottom = 482.0
+texture = ExtResource("6_56v3a")
+
+[node name="Highlight2" type="TextureRect" parent="InitialsSelector" unique_id=1366715091]
+layout_mode = 0
+offset_left = 360.0
+offset_top = 359.0
+offset_right = 798.0
+offset_bottom = 480.0
+texture = ExtResource("7_o57t2")
+
+[node name="Highlight3" type="TextureRect" parent="InitialsSelector" unique_id=1699807995]
+layout_mode = 0
+offset_left = 360.0
+offset_top = 360.0
+offset_right = 810.0
+offset_bottom = 478.0
+texture = ExtResource("8_uq3qu")
+
+[node name="HighlightConfirm" type="TextureRect" parent="InitialsSelector" unique_id=1407421789]
+layout_mode = 0
+offset_left = 308.0
+offset_top = 359.0
+offset_right = 837.0
+offset_bottom = 481.0
+texture = ExtResource("9_8bugq")
+
+[node name="Letter1" type="Label" parent="InitialsSelector" unique_id=1758153698]
+layout_mode = 0
+offset_left = 462.0
+offset_top = 406.0
+offset_right = 489.0
+offset_bottom = 432.0
+
+[node name="Letter2" type="Label" parent="InitialsSelector" unique_id=199512986]
+layout_mode = 0
+offset_left = 515.0
+offset_top = 406.0
+offset_right = 542.0
+offset_bottom = 432.0
+
+[node name="Letter3" type="Label" parent="InitialsSelector" unique_id=111427706]
+layout_mode = 0
+offset_left = 569.0
+offset_top = 406.0
+offset_right = 596.0
+offset_bottom = 432.0
+
+[node name="Confirm" type="Label" parent="InitialsSelector" unique_id=1180290658]
+layout_mode = 0
+offset_left = 652.0
+offset_top = 410.0
+offset_right = 716.0
+offset_bottom = 433.0

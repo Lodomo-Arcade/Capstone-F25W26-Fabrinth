@@ -1,0 +1,90 @@
+[gd_scene load_steps=10 format=3 uid="uid://cod2krm4kunfb"]
+
+[ext_resource type="Texture2D" uid="uid://dyk87qi4dfeml" path="res://assets/slime_green.png" id="1_7p1mj"]
+[ext_resource type="Script" uid="uid://6hk83xv4dc4y" path="res://gdscripts/enemy.gd" id="1_md0e3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_md0e3"]
+atlas = ExtResource("1_7p1mj")
+region = Rect2(0, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4ra3w"]
+atlas = ExtResource("1_7p1mj")
+region = Rect2(24, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5uy6h"]
+atlas = ExtResource("1_7p1mj")
+region = Rect2(48, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c4w8v"]
+atlas = ExtResource("1_7p1mj")
+region = Rect2(72, 24, 24, 24)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xwavj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_md0e3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4ra3w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5uy6h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c4w8v")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_md0e3"]
+size = Vector2(34, 7)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4ra3w"]
+size = Vector2(51, 27)
+
+[node name="Enemy" type="Node2D"]
+script = ExtResource("1_md0e3")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -33)
+scale = Vector2(3.6666667, 2.916667)
+sprite_frames = SubResource("SpriteFrames_xwavj")
+autoplay = "default"
+frame_progress = 0.79241335
+
+[node name="RayCastRight" type="RayCast2D" parent="."]
+position = Vector2(-1, -23)
+target_position = Vector2(27, 0)
+
+[node name="RayCastLeft" type="RayCast2D" parent="."]
+position = Vector2(-1, -23)
+target_position = Vector2(-27, 0)
+
+[node name="RayCastDownRight" type="RayCast2D" parent="."]
+position = Vector2(-1, -23)
+target_position = Vector2(28, 23)
+
+[node name="RayCastDownLeft" type="RayCast2D" parent="."]
+position = Vector2(-1, -23)
+target_position = Vector2(-29, 23)
+
+[node name="Stomp" type="Area2D" parent="."]
+collision_layer = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Stomp"]
+position = Vector2(0, -31)
+shape = SubResource("RectangleShape2D_md0e3")
+
+[node name="Hitbox" type="Area2D" parent="."]
+collision_layer = 2
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox"]
+position = Vector2(-0.5, -13.5)
+shape = SubResource("RectangleShape2D_4ra3w")
+
+[connection signal="body_entered" from="Stomp" to="." method="_on_stomp_body_entered"]
+[connection signal="body_entered" from="Hitbox" to="." method="_on_hitbox_body_entered"]

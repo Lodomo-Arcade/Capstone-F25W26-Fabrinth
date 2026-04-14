@@ -1,0 +1,47 @@
+[gd_scene format=4 uid="uid://tpbvinrxh1nw"]
+
+[ext_resource type="TileSet" uid="uid://dutuxk1ev1e1m" path="res://assets/tilemaps/obsticles.tres" id="1_71lia"]
+[ext_resource type="PackedScene" uid="uid://cuna3e666gutk" path="res://scenes/enemies/segfault.tscn" id="2_o207v"]
+[ext_resource type="PackedScene" uid="uid://dugioi5t1om3w" path="res://scenes/enemies/profDemo.tscn" id="3_81aj6"]
+[ext_resource type="PackedScene" uid="uid://ctnyrlo36iyqk" path="res://scenes/collectible.tscn" id="4_we11a"]
+
+[node name="Layout8" type="Node2D" unique_id=2020583007]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=843289440]
+texture_filter = 1
+scale = Vector2(3.25, 3.25)
+tile_map_data = PackedByteArray("AAD5/wEAAAABAAUAAAD7/wEAAAAEAAUAAAD6/wEAAAACAAUAAAD9/wEAAQANAAYAAAACAAEAAQABAAYAAAD//wEAAAABAAUAAAAAAAEAAAAEAAUAAAD//wIAAAABAAYAAAAAAAIAAAAEAAYAAAD//wMAAAABAAcAAAAAAAMAAAAEAAcAAAAEAAEAAAABAAUAAAAFAAEAAAACAAUAAAAGAAEAAAAEAAUAAAD5/wIAAAABAAYAAAAEAAIAAAABAAYAAAD7/wIAAAAEAAYAAAAGAAIAAAAEAAYAAAD5/wMAAAABAAcAAAAEAAMAAAABAAcAAAD7/wMAAAAEAAcAAAAGAAMAAAAEAAcAAAA=")
+tile_set = ExtResource("1_71lia")
+
+[node name="Segfault" parent="." unique_id=35049739 instance=ExtResource("2_o207v")]
+position = Vector2(-291, 56)
+
+[node name="Segfault2" parent="." unique_id=683834951 instance=ExtResource("2_o207v")]
+position = Vector2(1, 57)
+
+[node name="Segfault3" parent="." unique_id=473863049 instance=ExtResource("2_o207v")]
+position = Vector2(283, 58)
+
+[node name="ProfDemo" parent="." unique_id=2040655628 instance=ExtResource("3_81aj6")]
+position = Vector2(617, 45)
+
+[node name="Collectible" parent="." unique_id=1471205086 instance=ExtResource("4_we11a")]
+position = Vector2(-352, 34)
+
+[node name="Collectible2" parent="." unique_id=1604321245 instance=ExtResource("4_we11a")]
+position = Vector2(-234, 32)
+
+[node name="Collectible3" parent="." unique_id=1298142555 instance=ExtResource("4_we11a")]
+position = Vector2(230, 31)
+
+[node name="Collectible4" parent="." unique_id=289266503 instance=ExtResource("4_we11a")]
+position = Vector2(336, 30)
+
+[node name="Collectible5" parent="." unique_id=807417138 instance=ExtResource("4_we11a")]
+position = Vector2(1, -4)
+
+[node name="Collectible6" parent="." unique_id=2001264446 instance=ExtResource("4_we11a")]
+position = Vector2(-1, -51)
+
+[node name="Collectible7" parent="." unique_id=377750874 instance=ExtResource("4_we11a")]
+position = Vector2(-1, -100)
